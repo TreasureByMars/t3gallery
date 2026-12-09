@@ -20,7 +20,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={`${geist.variable}`}>
-        <div className="w-full"> First Layout</div>
+        <div className="w-full">First Layout</div>
         {children}
       </body>
     </html>

@@ -11,7 +11,17 @@ const mockImages=mockUrls.map((url, index) => ({
 export default function HomePage() {
   return(
     <main className="flex min-h-screen flex-col items-center justify-center bg-gradient-to-b from-[#FFFFFF] to-[#EEB8C4] text-white">
-      <body>
+
+        
+        <p><br></br></p>
+
+        <div role="alert" className="alert">
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" className="stroke-current text-info h-6 w-6 shrink-0">
+    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+  </svg>
+  <span>当サイトへようこそ！ご覧いただきありがとうございます。</span>
+</div>
+
       <p><br></br></p>
       <div className="flex flex-wrap gap-4">
         {mockImages.map((image) => (
@@ -123,11 +133,15 @@ export default function HomePage() {
             <br></br>
           </div>
 
-        </body>
 
-        <div>
+        {/* <div>
           <Link href="/layer02">第2層</Link>
-        </div>
+        </div> */}
+
+          <a className="btn btn-wide" href="/layer02">第2層</a>
+
+          <p><br></br></p>
+
     </main>
 
   );
