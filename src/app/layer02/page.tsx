@@ -7,7 +7,7 @@ export default function Layer2Page() {
           <br></br>
         </p>
 
-        <img src="/P3R-Logo.png" width={300} height={300} alt="P3R Logo"/>
+        <img src="/P3R Logo.png" width={300} height={300} alt="P3R Logo"/>
 
         <div className="aura text-orange-600">
           <div className="card bg-[#f07dca] [--card-p:0.2rem]">
